@@ -7,6 +7,20 @@ Il repository non ha ancora versioni rilasciate.
 
 ## Non rilasciato
 
+### 2026-11-23
+
+#### Modificato
+
+- SolidCraft per macOS aggiornato da 0.45.0 a 0.47.0 (`scripts/setup-mac.sh`).
+  L'hash SHA-256 del dmg scaricato coincide con quello pubblicato nel file
+  `SHA256SUMS.txt` della release. Dalla 0.46 il programma raccoglie
+  statistiche d'uso anonime; dalla 0.47.0 non conta né invia nulla finché non
+  si accetta l'avviso del primo avvio (si disattivano da Preferenze › Privacy
+  o con la variabile `DO_NOT_TRACK`).
+- Open CAD Studio per macOS aggiornato da v2026.46 a v2026.47
+  (`scripts/setup-mac.sh`). La release non pubblica checksum: l'hash SHA-256
+  è calcolato sul dmg scaricato.
+
 ### 2026-11-20
 
 #### Modificato
