@@ -14,11 +14,11 @@
 # di Xcode (xcode-select --install); OpenSCAD richiede Xcode completo.
 set -euo pipefail
 
-REA_VERSION="6.10.1"
-SOLIDCRAFT_VERSION="0.47.0"
-SOLIDCRAFT_SHA256="d971cb177bd9068ab222c77df3a47b0e8a5a477717e90e3533a7359326a14780"
-OPENCADSTUDIO_VERSION="2026.47"
-OPENCADSTUDIO_SHA256="98055fd157bdc81fae75ad0d9dde9f49bf7912ec47ec7b3d3b3e231b8fd291d2"
+REA_VERSION="7.0.0"
+SOLIDCRAFT_VERSION="0.54.1"
+SOLIDCRAFT_SHA256="913d96d0c3de2d4ad7b6994c4c7c7c41fb2eea3209c9a464c8bf20ef5ae450d5"
+OPENCADSTUDIO_VERSION="2026.48"
+OPENCADSTUDIO_SHA256="ad3d43e2df336aa33f104e408c5d00967f0ce448d1e77fd3d1f59b8e1504aaa7"
 OPENSCAD_REF="openscad-2026.10-TEST4"
 GHIDRA_VERSION="12.2"
 GHIDRA_BUILD_DATE="20261016"
@@ -67,7 +67,7 @@ app_version() {  # versione di un'app in /Applications (vuota se assente)
 }
 
 # --- REA -------------------------------------------------------------------
-# REA 6.10.1 richiede Node ^22.23.4 || ^24.22.1 || >=26.12.1
+# REA 7.0.0 richiede Node ^22.23.4 || ^24.22.1 || >=26.12.1
 node_ok() {
   command -v node >/dev/null && node -e '
   const [a, b, c] = process.versions.node.split(".").map(Number);
@@ -90,7 +90,7 @@ fi
 # --- Ghidra (facoltativo) ----------------------------------------------------
 GHIDRA_DIR="$HOME/.local/ghidra_${GHIDRA_VERSION}_PUBLIC"
 if [ "$CON_GHIDRA" = 1 ]; then
-  # Ghidra 12.2 (e quindi REA 6.10) richiede JDK 25; REA lo cerca in JAVA_HOME
+  # Ghidra 12.2 (e quindi REA dalla 6.10) richiede JDK 25; REA lo cerca in JAVA_HOME
   brew list openjdk@25 >/dev/null 2>&1 || brew install openjdk@25
   JAVA_HOME="$(brew --prefix openjdk@25)/libexec/openjdk.jdk/Contents/Home"
 fi

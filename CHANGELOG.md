@@ -7,6 +7,27 @@ Il repository non ha ancora versioni rilasciate.
 
 ## Non rilasciato
 
+### 2026-12-04
+
+#### Modificato
+
+- REA aggiornato da `rea-agents@6.10.1` a `rea-agents@7.0.0` (`.mcp.json`,
+  `CLAUDE.md`, `README.md` e i tre script di installazione). Requisiti
+  invariati: Node `^22.23.4 || ^24.22.1 || >=26.12.1`, Ghidra 12.2 o
+  successivo con JDK 25. La 7.0 cambia il formato dei risultati: i riepiloghi
+  stanno entro 32 KiB salvo `detail: "complete"`, la CLI conserva nella cache i
+  risultati che superano il limite (`--no-retain` per evitarlo), accetta solo
+  opzioni in kebab-case, `failure_kind` sostituisce `format_failure` e le
+  slice `arm64e` vanno scelte esplicitamente. Le opzioni di `rea setup` usate
+  dagli script (`--client`, `--skill-client`, `--yes`) restano valide.
+- SolidCraft per macOS aggiornato da 0.47.0 a 0.54.1 (`scripts/setup-mac.sh`).
+  L'hash SHA-256 del dmg scaricato coincide con quello di `SHA256SUMS.txt`
+  della release. I progetti salvati passano al formato 77 e i disegni al 14:
+  le versioni precedenti probabilmente non li aprono.
+- Open CAD Studio per macOS aggiornato da v2026.47 a v2026.48
+  (`scripts/setup-mac.sh`). La release non pubblica checksum: l'hash SHA-256
+  è calcolato sul dmg scaricato.
+
 ### 2026-11-23
 
 #### Modificato

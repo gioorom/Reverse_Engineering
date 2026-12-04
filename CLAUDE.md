@@ -17,7 +17,7 @@ Lingua di lavoro: italiano.
 
 - Reverse engineering: REA (`rea-agents`), registrato come server MCP in
   `.mcp.json`. Se gli strumenti MCP non sono disponibili usa la CLI `rea`
-  (o `npx -y rea-agents@6.10.1 <comando>`).
+  (o `npx -y rea-agents@7.0.0 <comando>`).
 - Binari nativi: Ghidra 12.2 con JDK 25 (REA legge il JDK da `JAVA_HOME`).
   In una sessione cloud, se `rea doctor` non trova Ghidra o `rea` manca,
   esegui prima `bash scripts/setup-cloud.sh` e imposta

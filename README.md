@@ -70,7 +70,7 @@ convenzioni per chi contribuisce sono in [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 | Strumento | Uso | Note |
 | --------- | --- | ---- |
-| [REA – Reverse Engineer Anything](https://github.com/morluto/rea) | Analisi di applicazioni JavaScript/Electron, .NET, siti web e binari nativi | Pacchetto npm `rea-agents@6.10.1`, registrato come server MCP in `.mcp.json` |
+| [REA – Reverse Engineer Anything](https://github.com/morluto/rea) | Analisi di applicazioni JavaScript/Electron, .NET, siti web e binari nativi | Pacchetto npm `rea-agents@7.0.0`, registrato come server MCP in `.mcp.json` |
 | [Ghidra 12.2](https://github.com/NationalSecurityAgency/ghidra) | Motore per l'analisi dei binari nativi usato da REA | Richiede JDK 25 a 64 bit (REA lo cerca in `JAVA_HOME`) e la variabile `GHIDRA_INSTALL_DIR` |
 | Python 3.10+ | Implementazioni e test dei progetti (es. `iec60909`) | numpy; pytest e pandapower per i test |
 
@@ -87,7 +87,7 @@ git clone https://github.com/gioorom/Reverse_Engineering.git
 # copia eventuali file già presenti nella vecchia cartella PROGRAMMAZIONE in:
 #   Reverse_Engineering\Wiki_Progettazione\PROGRAMMAZIONE\
 
-npm install --global rea-agents@6.10.1
+npm install --global rea-agents@7.0.0
 rea setup --client claude_code   # registra REA e installa la skill
 rea doctor                       # verifica
 
@@ -115,7 +115,7 @@ setx GHIDRA_INSTALL_DIR "C:\tools\ghidra_12.2_PUBLIC"
 setx JAVA_HOME "C:\Program Files\Eclipse Adoptium\jdk-25.x.x-hotspot"
 ```
 
-Ghidra 12.1.4 resta sul disco ma REA 6.10 non lo usa più: si può eliminare.
+Ghidra 12.1.4 resta sul disco ma REA (dalla 6.10) non lo usa più: si può eliminare.
 
 Poi riapri il terminale e verifica con `rea doctor`. L'analisi di
 JavaScript/Electron, .NET e siti web non richiede motori esterni.
@@ -133,7 +133,7 @@ bash scripts/setup-cloud.sh
 ```
 
 Lo script è idempotente: se serve aggiorna Node alla 22.23.4 (release ufficiale,
-hash verificato), installa `rea-agents@6.10.1`, la skill di REA per
+hash verificato), installa `rea-agents@7.0.0`, la skill di REA per
 Claude Code (`~/.claude/skills/reverse-engineer-anything`, con
 `rea setup --skill-client claude_code`; il server MCP resta quello di
 `.mcp.json`), il JDK 25 con apt se manca (e lo rende predefinito per le
@@ -159,9 +159,9 @@ o npm:
 
 | Strumento | Versione | Origine |
 | --- | --- | --- |
-| REA (`rea-agents`) + skill Claude Code | 6.10.1 | npm (sorgenti su `morluto/rea`) |
-| SolidCraft | 0.47.0 | release GitHub `tangency-labs/solidcraft`, `solidcraft-macos-universal.dmg` (hash SHA-256 verificato) → `/Applications` |
-| Open CAD Studio | v2026.47 | release GitHub `HakanSeven12/OpenCADStudio`, `OpenCADStudio-v<versione>-macos-arm64.dmg` (hash SHA-256 verificato) → `/Applications` |
+| REA (`rea-agents`) + skill Claude Code | 7.0.0 | npm (sorgenti su `morluto/rea`) |
+| SolidCraft | 0.54.1 | release GitHub `tangency-labs/solidcraft`, `solidcraft-macos-universal.dmg` (hash SHA-256 verificato) → `/Applications` |
+| Open CAD Studio | v2026.48 | release GitHub `HakanSeven12/OpenCADStudio`, `OpenCADStudio-v<versione>-macos-arm64.dmg` (hash SHA-256 verificato) → `/Applications` |
 | OpenSCAD | `openscad-2026.10-TEST4` | compilato dai sorgenti GitHub `openscad/openscad` (dipendenze Homebrew) → `/Applications` |
 | Ghidra (facoltativo) | 12.2 | release GitHub, hash SHA-256 verificato → `~/.local`, con `openjdk@25` di Homebrew |
 
@@ -183,7 +183,7 @@ Note:
   checksum (`SHA256SUMS.txt`), con cui l'hash è confrontato; Open CAD
   Studio non ne pubblica.
 - Se Node manca o è più vecchio di quanto richiede REA, lo script installa `node@22` con Homebrew.
-- REA 6.10 accetta solo Ghidra 12.2 o successivo, con JDK 25: lo legge da
+- REA (dalla 6.10) accetta solo Ghidra 12.2 o successivo, con JDK 25: lo legge da
   `JAVA_HOME`, che va impostata come indica lo script alla fine.
 - Ghidra 12.2 non pubblica checksum leggibili da qui: l'hash nello script è
   calcolato sull'archivio scaricato dalla release ufficiale.
