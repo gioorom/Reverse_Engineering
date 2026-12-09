@@ -160,8 +160,8 @@ o npm:
 | Strumento | Versione | Origine |
 | --- | --- | --- |
 | REA (`rea-agents`) + skill Claude Code | 7.0.0 | npm (sorgenti su `morluto/rea`) |
-| SolidCraft | 0.54.1 | release GitHub `tangency-labs/solidcraft`, `solidcraft-macos-universal.dmg` (hash SHA-256 verificato) → `/Applications` |
-| Open CAD Studio | v2026.48 | release GitHub `HakanSeven12/OpenCADStudio`, `OpenCADStudio-v<versione>-macos-arm64.dmg` (hash SHA-256 verificato) → `/Applications` |
+| SolidCraft | 0.57.0 | release GitHub `tangency-labs/solidcraft`, `solidcraft-macos-universal.dmg` (hash SHA-256 verificato) → `/Applications` |
+| Open CAD Studio | v2026.49 | release GitHub `HakanSeven12/OpenCADStudio`, `OpenCADStudio-v<versione>-macos-arm64.dmg` (hash SHA-256 verificato) → `/Applications` |
 | OpenSCAD | `openscad-2026.10-TEST4` | compilato dai sorgenti GitHub `openscad/openscad` (dipendenze Homebrew) → `/Applications` |
 | Ghidra (facoltativo) | 12.2 | release GitHub, hash SHA-256 verificato → `~/.local`, con `openjdk@25` di Homebrew |
 
