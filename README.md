@@ -70,7 +70,7 @@ convenzioni per chi contribuisce sono in [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 | Strumento | Uso | Note |
 | --------- | --- | ---- |
-| [REA – Reverse Engineer Anything](https://github.com/morluto/rea) | Analisi di applicazioni JavaScript/Electron, .NET, siti web e binari nativi | Pacchetto npm `rea-agents@7.0.0`, registrato come server MCP in `.mcp.json` |
+| [REA – Reverse Engineer Anything](https://github.com/morluto/rea) | Analisi di applicazioni JavaScript/Electron, .NET, siti web e binari nativi | Pacchetto npm `rea-agents@7.1.0`, registrato come server MCP in `.mcp.json` |
 | [Ghidra 12.2](https://github.com/NationalSecurityAgency/ghidra) | Motore per l'analisi dei binari nativi usato da REA | Richiede JDK 25 a 64 bit (REA lo cerca in `JAVA_HOME`) e la variabile `GHIDRA_INSTALL_DIR` |
 | Python 3.10+ | Implementazioni e test dei progetti (es. `iec60909`) | numpy; pytest e pandapower per i test |
 
@@ -87,7 +87,7 @@ git clone https://github.com/gioorom/Reverse_Engineering.git
 # copia eventuali file già presenti nella vecchia cartella PROGRAMMAZIONE in:
 #   Reverse_Engineering\Wiki_Progettazione\PROGRAMMAZIONE\
 
-npm install --global rea-agents@7.0.0
+npm install --global rea-agents@7.1.0
 rea setup --client claude_code   # registra REA e installa la skill
 rea doctor                       # verifica
 
@@ -133,7 +133,7 @@ bash scripts/setup-cloud.sh
 ```
 
 Lo script è idempotente: se serve aggiorna Node alla 22.23.4 (release ufficiale,
-hash verificato), installa `rea-agents@7.0.0`, la skill di REA per
+hash verificato), installa `rea-agents@7.1.0`, la skill di REA per
 Claude Code (`~/.claude/skills/reverse-engineer-anything`, con
 `rea setup --skill-client claude_code`; il server MCP resta quello di
 `.mcp.json`), il JDK 25 con apt se manca (e lo rende predefinito per le
@@ -159,7 +159,7 @@ o npm:
 
 | Strumento | Versione | Origine |
 | --- | --- | --- |
-| REA (`rea-agents`) + skill Claude Code | 7.0.0 | npm (sorgenti su `morluto/rea`) |
+| REA (`rea-agents`) + skill Claude Code | 7.1.0 | npm (sorgenti su `morluto/rea`) |
 | SolidCraft | 0.57.0 | release GitHub `tangency-labs/solidcraft`, `solidcraft-macos-universal.dmg` (hash SHA-256 verificato) → `/Applications` |
 | Open CAD Studio | v2026.49 | release GitHub `HakanSeven12/OpenCADStudio`, `OpenCADStudio-v<versione>-macos-arm64.dmg` (hash SHA-256 verificato) → `/Applications` |
 | OpenSCAD | `openscad-2026.10-TEST4` | compilato dai sorgenti GitHub `openscad/openscad` (dipendenze Homebrew) → `/Applications` |

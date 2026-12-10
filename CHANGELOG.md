@@ -7,6 +7,21 @@ Il repository non ha ancora versioni rilasciate.
 
 ## Non rilasciato
 
+### 2026-12-10
+
+#### Modificato
+
+- REA aggiornato da `rea-agents@7.0.0` a `rea-agents@7.1.0` (`.mcp.json`,
+  `CLAUDE.md`, `README.md` e i tre script di installazione). Requisiti
+  invariati: Node `^22.23.4 || ^24.22.1 || >=26.12.1`, Ghidra 12.2 o
+  successivo con JDK 25. Modifiche incompatibili per chi legge i risultati:
+  import e risorse PE e pacchetti Debian restituiscono un riepilogo se il
+  risultato completo supera il limite (`detail: "complete"` per averlo
+  intero), il riepilogo sta in `summary` con le indicazioni in `delivery`,
+  `read_bytes` legge al massimo 1 MiB per chiamata, `retry_class` sostituisce
+  `retry` negli errori e gli strumenti `inspect_managed_*` vogliono `path` a
+  ogni chiamata. Le opzioni di `rea setup` usate dagli script restano valide.
+
 ### 2026-12-09
 
 #### Modificato

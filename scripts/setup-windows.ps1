@@ -14,7 +14,7 @@ param([switch]$SenzaGhidra)
 
 $ErrorActionPreference = 'Stop'
 
-$ReaVersion = '7.0.0'
+$ReaVersion = '7.1.0'
 $GhidraVersion = '12.2'
 $GhidraBuildDate = '20261016'
 $GhidraSha256 = '2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67'

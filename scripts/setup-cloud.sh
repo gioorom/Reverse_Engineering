@@ -4,8 +4,8 @@
 # viene installato con apt (Ubuntu/Debian).
 set -euo pipefail
 
-REA_VERSION="7.0.0"
-NODE_VERSION="22.23.4"  # REA 7.0.0 richiede Node ^22.23.4 || ^24.22.1 || >=26.12.1
+REA_VERSION="7.1.0"
+NODE_VERSION="22.23.4"  # REA 7.1.0 richiede Node ^22.23.4 || ^24.22.1 || >=26.12.1
 GHIDRA_VERSION="12.2"   # REA (dalla 6.10) richiede Ghidra 12.2 o successivo
 GHIDRA_BUILD_DATE="20261016"
 GHIDRA_SHA256="2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67"

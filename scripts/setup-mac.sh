@@ -14,7 +14,7 @@
 # di Xcode (xcode-select --install); OpenSCAD richiede Xcode completo.
 set -euo pipefail
 
-REA_VERSION="7.0.0"
+REA_VERSION="7.1.0"
 SOLIDCRAFT_VERSION="0.57.0"
 SOLIDCRAFT_SHA256="f400e37fff05b6a157feab760466b6ba00c5005b24bc2e046bdca7df1fb52493"
 OPENCADSTUDIO_VERSION="2026.49"
@@ -67,7 +67,7 @@ app_version() {  # versione di un'app in /Applications (vuota se assente)
 }
 
 # --- REA -------------------------------------------------------------------
-# REA 7.0.0 richiede Node ^22.23.4 || ^24.22.1 || >=26.12.1
+# REA 7.1.0 richiede Node ^22.23.4 || ^24.22.1 || >=26.12.1
 node_ok() {
   command -v node >/dev/null && node -e '
   const [a, b, c] = process.versions.node.split(".").map(Number);
