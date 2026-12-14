@@ -7,6 +7,20 @@ Il repository non ha ancora versioni rilasciate.
 
 ## Non rilasciato
 
+### 2026-12-14
+
+#### Modificato
+
+- SolidCraft per macOS aggiornato da 0.57.0 a 0.64.0 (`scripts/setup-mac.sh`).
+  L'hash SHA-256 del dmg scaricato coincide con quello di `SHA256SUMS.txt`
+  della release. I progetti salvati passano al formato 91 e i disegni al 26:
+  i file vecchi si convertono all'apertura, le versioni precedenti
+  probabilmente non aprono quelli nuovi.
+- Open CAD Studio per macOS aggiornato da v2026.49 a v2026.51 (non esiste una
+  v2026.50; `scripts/setup-mac.sh`). La release non pubblica checksum: l'hash
+  SHA-256 è calcolato sul dmg scaricato. OLEOPEN non avvia più programmi o
+  script incorporati.
+
 ### 2026-12-10
 
 #### Modificato
