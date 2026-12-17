@@ -7,6 +7,22 @@ Il repository non ha ancora versioni rilasciate.
 
 ## Non rilasciato
 
+### 2026-12-17
+
+#### Modificato
+
+- REA aggiornato da `rea-agents@7.1.0` a `rea-agents@7.2.0` (`.mcp.json`,
+  `CLAUDE.md`, `README.md` e i tre script di installazione). Requisiti
+  invariati: Node `^22.23.4 || ^24.22.1 || >=26.12.1`, Ghidra 12.2 o
+  successivo con JDK 25. Modifiche incompatibili per chi legge i risultati:
+  `read_bytes` e `inspect_sqlite_database` restituiscono un riepilogo se il
+  risultato completo supera il limite (`detail: "complete"` per averlo
+  intero), i limiti di `--filter-output` vanno scritti in decimale, l'analisi
+  ELF Xtensa è più restrittiva e cambiano alcuni campi di
+  `inspect_il2cpp_metadata`, `inspect_binary_hardening`,
+  `inspect_elf_debug_link`, `inspect_plist` e NuGet. Le opzioni di
+  `rea setup` usate dagli script restano valide.
+
 ### 2026-12-14
 
 #### Modificato
