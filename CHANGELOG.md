@@ -7,6 +7,21 @@ Il repository non ha ancora versioni rilasciate.
 
 ## Non rilasciato
 
+### 2026-12-21
+
+#### Modificato
+
+- SolidCraft per macOS aggiornato da 0.64.0 a 0.69.0 (`scripts/setup-mac.sh`).
+  L'hash SHA-256 del dmg scaricato coincide con quello di `SHA256SUMS.txt`
+  della release. I progetti salvati passano al formato 98 e i disegni al 31:
+  i file vecchi si convertono all'apertura, le versioni precedenti
+  probabilmente non aprono quelli nuovi. La 0.69.0 introduce le saldature
+  costruite sul modello, con simboli 3D.
+- Open CAD Studio per macOS aggiornato da v2026.51 a v2026.52
+  (`scripts/setup-mac.sh`). La release non pubblica checksum: l'hash SHA-256
+  è calcolato sul dmg scaricato. Le release settimanali escono ora il lunedì
+  alle 00:05 UTC.
+
 ### 2026-12-17
 
 #### Modificato
