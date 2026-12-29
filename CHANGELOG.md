@@ -7,6 +7,25 @@ Il repository non ha ancora versioni rilasciate.
 
 ## Non rilasciato
 
+### 2026-12-29
+
+#### Modificato
+
+- SolidCraft per macOS aggiornato da 0.69.0 a 0.75.0 (`scripts/setup-mac.sh`).
+  L'hash SHA-256 del dmg scaricato coincide con quello di `SHA256SUMS.txt`
+  della release. I progetti salvati passano al formato 104 e i disegni al 36:
+  i file vecchi si convertono all'apertura, le versioni precedenti
+  probabilmente non aprono quelli nuovi. Tra la 0.70.0 e la 0.75.0 arrivano
+  superfici T-spline, strumenti per carpenteria (angoli tagliati, giunti a
+  45°, offset dei profili), norma e quote di saldatura come espressioni,
+  schede materiale v4, masse dei corpi, note di progetto, cavi e, nei
+  disegni, GD&T sugli assi dei fori, simboli di saldatura e unità alternative.
+- Open CAD Studio per macOS aggiornato da v2026.52 a v2026.53
+  (`scripts/setup-mac.sh`). La release non pubblica checksum: l'hash SHA-256
+  è calcolato sul dmg scaricato. Novità principali: riferimenti esterni
+  rinominabili, testi alle larghezze del formato DWG, `SECTIONSHEETS`,
+  comandi per nuvole di punti, `PARTSLIST`/`AUTOBALLOON`.
+
 ### 2026-12-21
 
 #### Modificato
